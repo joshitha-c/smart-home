@@ -1,4 +1,4 @@
-# SmartHome 
+# SmartHome controller
 
 this is a customised smart home automation system designed using kicad. it has a single integrated pcb that combines the main controller, power management, relay control, sensor circuits, energy monitoring and communication interfaces. the board uses an ESP32-S3 as the main controller and includes six independent relay channels for controlling connected appliances. it also includes temperature, humidity, pressure, light, motion, door and water leak sensing.
 
