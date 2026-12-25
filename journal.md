@@ -1,4 +1,4 @@
-## hrs spent: 1.25
+<img width="1647" height="882" alt="image" src="https://github.com/user-attachments/assets/74306315-6115-4b61-bf5e-c468038556ca" />## hrs spent: 1.25
 # date: 23/12
 ### Journal0:
 in this part,added the ESP32-S3-WROOM-1 as the main controller and planned the power supply section with a 12v dc input, protection components, and buck converters to generate the required 5V and 3.3v outputs.i also worked on the usb c programming connection with esd protection, along with the reset and boot buttons and power indicator leds.the main focus of this phase was to set up a stable power system and the basic controller connections so that the other modules can be added in the upcoming phases.i also considered keeping the usb c power separate from the main board supply.
@@ -38,7 +38,43 @@ in this part,i worked on adding the storage and communication interfaces ,i incl
 <img width="926" height="292" alt="image" src="https://github.com/user-attachments/assets/4c30d08d-373f-4681-a92e-9a286bbd13fa" />
 <img width="1011" height="752" alt="image" src="https://github.com/user-attachments/assets/b1552ba1-8dae-4da0-8f34-a952ee575ec2" />
 <img width="521" height="245" alt="image" src="https://github.com/user-attachments/assets/f2550351-c8fe-4c13-b0f0-12330bfa5b75" />
-## hrs spent: 2
-# date: 24/12
+## hrs spent: 1.5
+# date: 25/12
 ### Journal6:
-In this phase, I worked on integrating all the different sections of the SmartHome Nexus project into one complete schematic. I reviewed the ESP32-S3 controller, six-channel relay circuit, sensors, energy monitoring, RTC, display, storage and communication interfaces to make sure everything was properly connected. I also checked the GPIO assignments, I2C, SPI and UART connections to identify any conflicts. Along with that, I reviewed the power distribution, component ratings, protection circuits and current requirements of the different sections. I also worked on cleaning up the schematic, organizing the components and checking the ERC warnings in KiCad. The main focus of this phase was to bring the entire design together, fix possible connection issues and make sure the schematic was properly prepared for the final PCB layout.
+i worked on integrating all the different sections of the project into one complete schematic. i reviewed the esp32 s3 controller,6 channel relay circuit, sensors, energy monitoring, rtc, display, storage and communication interfaces to make sure everything was properly connected.i also checked the gpios assignments,i2c, spi and uart connections to identify any conflicts.along with that,i reviewed the power distribution,component ratings, protection circuits and current requirements of the different sections.i also worked on cleaning up the schematic, organizing the components and checking the ERC warnings in KiCad.
+<img width="1643" height="827" alt="image" src="https://github.com/user-attachments/assets/f984d818-b096-4799-82d8-c1424c810ed8" />
+<img width="715" height="677" alt="image" src="https://github.com/user-attachments/assets/d9b50b41-4039-409c-b021-5f90696208d2" />
+## hrs spent: 0.5
+# date: 25/12
+### Journal7:
+i had added all the footprints to the parts needed by verifyng it throught the lscs website
+<img width="1650" height="882" alt="image" src="https://github.com/user-attachments/assets/d4c1ca67-7e45-4d4a-8ffd-d18d4d79278d" />
+<img width="1647" height="882" alt="image" src="https://github.com/user-attachments/assets/ec023c6f-a70f-444f-8a03-400e7830c157" />
+<img width="1636" height="871" alt="image" src="https://github.com/user-attachments/assets/64a12131-1e2e-4e74-bb92-44bb9eefe22a" />
+## hrs spent: 0.5
+# date: 25/12
+### Journal8:
+i had updated the schematics from the pcb and then i had arranged it in the proper layout
+<img width="748" height="793" alt="image" src="https://github.com/user-attachments/assets/9a599c6f-483c-450c-9d5f-1d730041b30b" />
+<img width="1086" height="796" alt="image" src="https://github.com/user-attachments/assets/7c5db36a-31b6-4f14-8fa2-44e47252c212" />
+## hrs spent:2
+# date: 25/12
+### Journal9:
+power was routed first because it carries the most current and needs the widest tracks.i covered the 12v input, the 5v and 3.3v supplies, ground, the relay coils and the six relay outputs.one inner layer is all ground and the other is all 3.3v, so parts reach them through a short via.the relay output tracks are mostly 3 mm wide, with short narrower spots near the diodes. relay 2 has the narrowest at 1.25 mm, so it should stay at about 2 to 3 A.
+<img width="938" height="633" alt="image" src="https://github.com/user-attachments/assets/2ee27d88-379a-4a8a-90c3-5143a03f4179" />
+<img width="488" height="323" alt="image" src="https://github.com/user-attachments/assets/f310e152-9a6f-4a38-9438-6f130c6bc144" />
+<img width="488" height="323" alt="image" src="https://github.com/user-attachments/assets/52b863a1-65bc-40a0-a503-a5b77b9fa839" />
+## hrs spent:2
+# date: 25/12
+### Journal10:
+with power done, the thinner signal tracks went in around it  usb,sd card, screen, buttons, sensors, rs485 and the relay control lines.they run on the top and bottom layers and change sides through vias.the empty space on both sides was then filled with ground copper.and then i had completed most of the routing now i should just check drc
+<img width="844" height="570" alt="image" src="https://github.com/user-attachments/assets/b27355d4-3bf6-4b2c-8bfa-ed6c07c78449" />
+<img width="488" height="323" alt="image" src="https://github.com/user-attachments/assets/d2516ab2-f2a6-40d0-84bd-1aad591d6593" />
+<img width="488" height="323" alt="image" src="https://github.com/user-attachments/assets/c97dcf6d-4904-4ea1-8be9-d7879304b540" />
+## hrs spent:1.25
+# date: 25/12
+### Journal11:
+i did design rule check and it showed 252 errors.they all had one cause the four large copper areas had been flipped off the board by accident, which disconnected the ground and 3.3v pads.putting them back cleared every error, and they are now locked in place.and then i had exported all the files to github and wrote the bom
+<img width="938" height="633" alt="image" src="https://github.com/user-attachments/assets/ab7922b8-47ef-4573-9c2b-b6b9ea5b1ad2" />
+<img width="488" height="467" alt="image" src="https://github.com/user-attachments/assets/4db83bd7-c4af-48b7-9f2e-04c32d9fd5ba" />
+<img width="488" height="467" alt="image" src="https://github.com/user-attachments/assets/6420ec16-c880-4e93-931b-065e2f36d1c3" />
