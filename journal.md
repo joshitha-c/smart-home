@@ -1,4 +1,4 @@
-<img width="1647" height="882" alt="image" src="https://github.com/user-attachments/assets/74306315-6115-4b61-bf5e-c468038556ca" />## hrs spent: 1.25
+## hrs spent: 1.25
 # date: 23/12
 ### Journal0:
 in this part,added the ESP32-S3-WROOM-1 as the main controller and planned the power supply section with a 12v dc input, protection components, and buck converters to generate the required 5V and 3.3v outputs.i also worked on the usb c programming connection with esd protection, along with the reset and boot buttons and power indicator leds.the main focus of this phase was to set up a stable power system and the basic controller connections so that the other modules can be added in the upcoming phases.i also considered keeping the usb c power separate from the main board supply.
